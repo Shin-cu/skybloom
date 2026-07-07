@@ -20,7 +20,7 @@ Open `index.html` in your browser, or serve with any static server:
 npx serve .
 ```
 
-Then visit `http://localhost:3000`.
+Then visit `https://skybloom1.netlify.app/`.
 
 ## Customize
 
